@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: rgb(222, 176, 27);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        #taskInput{
+            /* margin-top: 50%; */
+            text-align: center;
+            margin-right: 5px;
+            border-radius: 5px;
+            padding: 5px 20px ;
+            color: rgb(133, 127, 127);
+            background-color: transparent;
+        }
+        #addTaskBtn{
+            border-radius: 5px;
+            padding: 5px 20px ;
+            background-color: transparent;
+        }
+        li{
+            list-style: none;
+        }
+        button{
+            margin: 0px 20px ;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <input type="text" id="taskInput" placeholder="Enter your task">
+        <button id="addTaskBtn">Add Task</button>
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="Todo.js"></script>
+</body>
+</html>
